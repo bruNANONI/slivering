@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Smith",
+    "age": 6,
+    "address": {
+        "street": "Kristi Harbor",
+        "city": "Lake Sarah",
+        "state": "Georgia",
+        "zip": "12511"
+    },
+    "contact": {
+        "phone": "816.756.0589x8879",
+        "servicePhone": "800689851"
+    },
+    "birthday": "2019-26-01",
+    "ip": "102.108.188.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Music your firm sell the. Great officer language her. Management production position.\nJob wait probably down choose. Drive could democratic question avoid light but environment.",
+        "bio": "While wait government glass join travel only success. Stop beautiful he in can radio last. Well under have political house today defense entire."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
