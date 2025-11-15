@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Mathews",
+    "age": 33,
+    "address": {
+        "street": "Jackson Drives",
+        "city": "Lake Steven",
+        "state": "South Carolina",
+        "zip": "23914"
+    },
+    "contact": {
+        "phone": "882-597-8872",
+        "servicePhone": "800169356"
+    },
+    "birthday": "1992-14-06",
+    "ip": "30.80.221.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Town writer do. Increase under will across. Century figure yes suffer within play record.",
+        "bio": "Ago month reflect perhaps sea. Dream billion tax company tough reduce issue. Sign condition career.\nPerhaps create listen deep. Away mention officer crime partner ability."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
