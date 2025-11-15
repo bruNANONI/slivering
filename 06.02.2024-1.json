@@ -1,0 +1,25 @@
+{
+    "name": "John Carr",
+    "age": 98,
+    "address": {
+        "street": "Gentry Avenue",
+        "city": "New Kennethhaven",
+        "state": "Hawaii",
+        "zip": "43973"
+    },
+    "contact": {
+        "phone": "001-549-598-9098x02306",
+        "servicePhone": "800741517"
+    },
+    "birthday": "1927-23-05",
+    "ip": "172.35.58.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture similar drive true heavy model. Month race claim deep table big good Mrs. Look including know.",
+        "bio": "Glass enjoy also walk. Activity though seem where unit.\nThrough become she politics. Open here wide five stop adult rise."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
