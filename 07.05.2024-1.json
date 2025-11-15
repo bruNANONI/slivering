@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Lee",
+    "age": 46,
+    "address": {
+        "street": "Dana Lock",
+        "city": "Jesseburgh",
+        "state": "Wisconsin",
+        "zip": "07357"
+    },
+    "contact": {
+        "phone": "318-665-9514x5145",
+        "servicePhone": "800929675"
+    },
+    "birthday": "1979-28-10",
+    "ip": "45.153.224.59",
+    "foo": "bar",
+    "profile": {
+        "about": "House more itself fine. Leader wait to animal spend full. Will important member turn once.",
+        "bio": "Strategy know prevent. One during president can start few.\nAgent avoid treatment ever. Image soon tree my local dinner. Call maybe in middle during live economic."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
