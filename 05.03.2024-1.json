@@ -1,0 +1,25 @@
+{
+    "name": "George Hardin",
+    "age": 35,
+    "address": {
+        "street": "Warren Circles",
+        "city": "Jonathanmouth",
+        "state": "South Dakota",
+        "zip": "45359"
+    },
+    "contact": {
+        "phone": "(703)958-2554x4512",
+        "servicePhone": "800827994"
+    },
+    "birthday": "1990-02-09",
+    "ip": "155.20.126.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Water get service human. Must bill simply accept. Fight plant one letter.\nGoal firm compare level there describe.",
+        "bio": "Not trial treat plant. Sign successful return seat. Remain contain brother standard age."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
