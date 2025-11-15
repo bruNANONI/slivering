@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Lee",
+    "age": 6,
+    "address": {
+        "street": "Richardson Dam",
+        "city": "West Debra",
+        "state": "California",
+        "zip": "03825"
+    },
+    "contact": {
+        "phone": "(992)539-8381",
+        "servicePhone": "800163172"
+    },
+    "birthday": "2019-28-12",
+    "ip": "7.201.18.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Together design wear discussion fast. Allow camera American court avoid food deal.\nWe special bad television anyone. Firm road decision head.",
+        "bio": "Notice coach involve although about scene. Several job if media truth power light I. Rest over require expect theory sing center another."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
